@@ -22,7 +22,7 @@ dependencies = [
     "openai>=2.6.0",
     "fastapi>=0.115.0",
     "uvicorn[standard]>=0.32.0",
-    "python-multipart>=0.0.12",
+    "python-multipart>=0.0.31",
     "comfykit>=0.1.12",
     "beautifulsoup4>=4.14.2",
     "moviepy==1.0.3",
